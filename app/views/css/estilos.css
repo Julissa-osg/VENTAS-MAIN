@@ -44,8 +44,8 @@ body,html{
     justify-content: center;
     align-items: center;
     background: #000428;
-    background: -webkit-linear-gradient(to right, #004e92, #000428);
-    background: linear-gradient(to right, #004e92, #000428);
+    background: -webkit-linear-gradient(to right, #900092, #000428);
+    background: linear-gradient(to right, #900092, #000428);
 }
 
 .main-container > .login,
@@ -117,7 +117,7 @@ body,html{
 }
 /*=============Estilos barra superior*/
 .navBar{
-    background-color: #3F51B5;
+    background-color: #aa53cd;
     height: 45px;
     color: #fff;
     position: relative;
@@ -218,7 +218,7 @@ body,html{
     color: #fff;
     width: 100%;
     font-size: 25px;
-    background-color: #3F51B5;
+    background-color: #aa53cd;
 }
 .navLateral-body-cl,
 .navLateral-body-cr{
@@ -261,7 +261,7 @@ body,html{
     transition: all .3s ease-in-out;
 }
 .menu-principal li a:hover{
-    color: #3F51B5;
+    color: #aa53cd;
 }
 .menu-principal li a div.navLateral-body-cl,
 .menu-principal li a div.navLateral-body-cr{
@@ -291,13 +291,13 @@ body,html{
     transition: all .3s ease-in-out;
 }
 .sub-menu-options li a{ border-left: 4px solid transparent; }
-.sub-menu-options li a:hover{ border-left: 4px solid #3F51B5; }
+.sub-menu-options li a:hover{ border-left: 4px solid #aa53cd; }
 .btn-subMenu-show{
     background-color: rgba(0, 0, 0, 0.1);
 }
 .btn-subMenu-show .navLateral-body-cl,
 .btn-subMenu-show .navLateral-body-cr{
-    color: #3F51B5;
+    color: #aa53cd;
 }
 .btn-subMenu-show + .sub-menu-options{
     height: auto;
@@ -351,4 +351,9 @@ body,html{
     .pageContent-change{
        width: calc(100% - 300px);
     }
+}
+.dashboard .icon,
+.dashboard i,
+.dashboard span {
+  color: #7c3aed; /* MORADO */
 }

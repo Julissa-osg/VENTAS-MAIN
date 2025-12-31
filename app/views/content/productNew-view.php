@@ -13,9 +13,11 @@
 		  	<div class="column">
 		    	<div class="control">
 					<label>Código de barra <?php echo CAMPO_OBLIGATORIO; ?></label>
-				  	<input class="input" type="text" name="producto_codigo" pattern="[a-zA-Z0-9- ]{1,77}" maxlength="77" required >
+				  	<input class="input" type="text" name="producto_codigo"pattern="[a-zA-Z0-9 -]{1,77}" maxlength="77">
 				</div>
 		  	</div>
+
+
 		  	<div class="column">
 		    	<div class="control">
 					<label>Nombre <?php echo CAMPO_OBLIGATORIO; ?></label>
